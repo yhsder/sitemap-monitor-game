@@ -159,6 +159,10 @@ sites:
     sitemap_urls:
       - "https://aiimagine.io/sitemap.xml"
     active: true
+  - name: "piceditor"
+    sitemap_urls:
+      - "https://piceditor.ai/sitemap.xml"
+    active: true
 
 
 sitemap:
