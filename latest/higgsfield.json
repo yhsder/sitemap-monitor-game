@@ -74,6 +74,7 @@ https://higgsfield.ai/ja/blog/seedance-2-5-on-higgsfield-2026
 https://higgsfield.ai/ko/blog/seedance-2-5-on-higgsfield-2026
 https://higgsfield.ai/de/blog/seedance-2-5-on-higgsfield-2026
 https://higgsfield.ai/ja/flux-2-intro
+https://higgsfield.ai/ja/gpt-2
 https://higgsfield.ai/ja/gpt-image-2.5
 https://higgsfield.ai/ja/grok-imagine
 https://higgsfield.ai/ja/grok-imagine-1.5
@@ -85,7 +86,9 @@ https://higgsfield.ai/ja/seedream-5.0
 https://higgsfield.ai/ja/soul-intro
 https://higgsfield.ai/ja/wan-2.6
 https://higgsfield.ai/ja/wan-ai-video
+https://higgsfield.ai/ja/wan-animate-ai-video
 https://higgsfield.ai/de/flux-2-intro
+https://higgsfield.ai/de/gpt-2
 https://higgsfield.ai/de/gpt-image-2.5
 https://higgsfield.ai/de/grok-imagine
 https://higgsfield.ai/de/grok-imagine-1.5
@@ -97,7 +100,9 @@ https://higgsfield.ai/de/seedream-5.0
 https://higgsfield.ai/de/soul-intro
 https://higgsfield.ai/de/wan-2.6
 https://higgsfield.ai/de/wan-ai-video
+https://higgsfield.ai/de/wan-animate-ai-video
 https://higgsfield.ai/zh/flux-2-intro
+https://higgsfield.ai/zh/gpt-2
 https://higgsfield.ai/zh/gpt-image-2.5
 https://higgsfield.ai/zh/grok-imagine
 https://higgsfield.ai/zh/grok-imagine-1.5
@@ -109,6 +114,7 @@ https://higgsfield.ai/zh/seedream-5.0
 https://higgsfield.ai/zh/soul-intro
 https://higgsfield.ai/zh/wan-2.6
 https://higgsfield.ai/zh/wan-ai-video
+https://higgsfield.ai/zh/wan-animate-ai-video
 https://higgsfield.ai/ai-ad-generator
 https://higgsfield.ai/ai-avatar-generator
 https://higgsfield.ai/higgsfield-api
@@ -344,11 +350,11 @@ https://higgsfield.ai/community/creators
 https://higgsfield.ai/community/originals
 https://higgsfield.ai/community/projects
 https://higgsfield.ai/arena
-https://higgsfield.ai/arena/methodology
 https://higgsfield.ai/contests/arena
 https://higgsfield.ai/effects
 https://higgsfield.ai/ai-influencer-studio
 https://higgsfield.ai/lipsync-studio
+https://higgsfield.ai/musical-cards
 https://higgsfield.ai/camera-controls
 https://higgsfield.ai/viral
 https://higgsfield.ai/ugc
@@ -594,6 +600,7 @@ https://higgsfield.ai/es/flux-2-intro
 https://higgsfield.ai/es/games-intro
 https://higgsfield.ai/es/gemini-omni-flash
 https://higgsfield.ai/es/generate
+https://higgsfield.ai/es/gpt-2
 https://higgsfield.ai/es/gpt-image-2.5
 https://higgsfield.ai/es/grok-imagine
 https://higgsfield.ai/es/grok-imagine-1.5
@@ -640,6 +647,7 @@ https://higgsfield.ai/es/veo3.1
 https://higgsfield.ai/es/voice-cloning
 https://higgsfield.ai/es/wan-2.6
 https://higgsfield.ai/es/wan-ai-video
+https://higgsfield.ai/es/wan-animate-ai-video
 https://higgsfield.ai/ko
 https://higgsfield.ai/ko/about
 https://higgsfield.ai/ko/academy/courses
@@ -673,6 +681,7 @@ https://higgsfield.ai/ko/enterprise
 https://higgsfield.ai/ko/flux-2-intro
 https://higgsfield.ai/ko/gemini-omni-flash
 https://higgsfield.ai/ko/generate
+https://higgsfield.ai/ko/gpt-2
 https://higgsfield.ai/ko/gpt-image-2.5
 https://higgsfield.ai/ko/grok-imagine
 https://higgsfield.ai/ko/grok-imagine-1.5
@@ -712,6 +721,7 @@ https://higgsfield.ai/ko/trust
 https://higgsfield.ai/ko/veo3.1
 https://higgsfield.ai/ko/wan-2.6
 https://higgsfield.ai/ko/wan-ai-video
+https://higgsfield.ai/ko/wan-animate-ai-video
 https://higgsfield.ai/@higgsfield.studio/projects/trigger
 https://higgsfield.ai/@higgsfield.studio/projects/if-you-stop-loving-me-ill-die
 https://higgsfield.ai/@higgsfield.studio/projects/red-flag
@@ -754,7 +764,6 @@ https://higgsfield.ai/blog/seedance4k-breakdown
 https://higgsfield.ai/blog/ai-ad-agency
 https://higgsfield.ai/blog/ai-car-commercial-youtube-guide
 https://higgsfield.ai/blog/ai-vs-vfx
-https://higgsfield.ai/blog/2ciMub39hMpT5OnTf2uHzs
 https://higgsfield.ai/blog/Product-Videos-TikTok-Reels-Without-Filming
 https://higgsfield.ai/blog/Higgsfield-Omni-VFX
 https://higgsfield.ai/blog/How-to-Use-AI-for-Storyboards-Higgsfield-Popcorn
@@ -762,15 +771,19 @@ https://higgsfield.ai/blog/seedance-2-5
 https://higgsfield.ai/blog/vfx_4k
 https://higgsfield.ai/blog/Santiago-breakdown
 https://higgsfield.ai/blog/Restore-Your-Old-Video-With-Higgsfield-Upscale
-https://higgsfield.ai/blog/61UhiQpNLVrX41WA7QGFdc
 https://higgsfield.ai/blog/claude-ad-production-end-to-end
 https://higgsfield.ai/blog/case4k
 https://higgsfield.ai/blog/Next-Gen-AI-Photo-Editing-Tool-Higgsfield-Popcorn
 https://higgsfield.ai/blog/higgsfield-anthropic-linked-billing
 https://higgsfield.ai/blog/Higgsfield-Upscale-Phone-vs-Camera
 https://higgsfield.ai/blog/higgsfield-mcp-moves-to-cimd
-https://higgsfield.ai/blog/uVZgCaZTenC8R7iXtQr8R
+https://higgsfield.ai/blog/connect-ai-ad-creatives-to-revenue
+https://higgsfield.ai/blog/how-to-upscale-video-with-ai
+https://higgsfield.ai/blog/ai-video-platforms-dedicated-support-onboarding
+https://higgsfield.ai/blog/how-to-access-minimax-h3
+https://higgsfield.ai/blog/best-platforms-happy-wan
 https://higgsfield.ai/blog/how-to-make-ai-avatar-2026
+https://higgsfield.ai/blog/higgsfield-appoints-amy-shapero-cfo
 https://higgsfield.ai/blog/nano-banana-3-on-higgsfield
 https://higgsfield.ai/blog/happy-wan-prompt-guide
 https://higgsfield.ai/blog/higgsfield-1-5b-annualized-revenue-run-rate
@@ -1112,7 +1125,6 @@ https://higgsfield.ai/blog/Visual-Consistency-of-AI-Generated-Photo-and-Video
 https://higgsfield.ai/blog/AI-Tool-That-Allows-You-to-Replace-Faces-in-a-Movie-Scene
 https://higgsfield.ai/blog/How-to-Use-Google-Veo-3.1-Complete-Guide-for-the-New-Model
 https://higgsfield.ai/blog/Upgrade-the-Quality-of-Old-Videos-using-Upscale
-https://higgsfield.ai/blog/7yl97OfLfW8LCpOD41wU2Q
 https://higgsfield.ai/blog/Higgsfield-Photodump-Studio-Your-Viral-Photoshoot
 https://higgsfield.ai/blog/Higgsfield-SOUL-Turns-Prompts-Into-Fashion-Ready-Shots
 https://higgsfield.ai/blog/guides
@@ -1122,7 +1134,6 @@ https://higgsfield.ai/blog/creatorstories
 https://higgsfield.ai/blog/editorials
 https://higgsfield.ai/blog/inside-higgsfield
 https://higgsfield.ai/blog/author/David-Matamoros
-https://higgsfield.ai/blog/author/ilyas-issa
 https://higgsfield.ai/blog/author/Mariam-Barova
 https://higgsfield.ai/blog/author/Rus-Syzdykov
 https://higgsfield.ai/creator-hub/changelog
@@ -1216,7 +1227,6 @@ https://higgsfield.ai/creator-hub/help-center/community/how-do-achievements-work
 https://higgsfield.ai/creator-hub/help-center/community/how-do-contests-work
 https://higgsfield.ai/creator-hub/case-studies
 https://higgsfield.ai/creator-hub/case-studies/creators
-https://higgsfield.ai/creator-hub/case-studies/customers
 https://higgsfield.ai/creator-hub/case-studies/vertexcgi-higgsfield-nba-finals-case-study
 https://higgsfield.ai/creator-hub/case-studies/one-of-one-maradona-apparel-ai-campaign
 https://higgsfield.ai/creator-hub/case-studies/video-ads-in-just-2-hours-with-higgsfield-mcp-alya-health-shares-their-insights
@@ -1224,7 +1234,6 @@ https://higgsfield.ai/creator-hub/case-studies/flat-budgets-bigger-targets-seven
 https://higgsfield.ai/creator-hub/case-studies/humanverse-castorama-turtle-campaign-higgsfield
 https://higgsfield.ai/creator-hub/case-studies/alterworld-studios-cut-pre-production-time-by-70-with-higgsfield-mcp
 https://higgsfield.ai/creator-hub/case-studies/fantasmagorie-adopt-dont-touch-my-mini-higgsfield
-https://higgsfield.ai/creator-hub/case-studies/double-shots-music-videos-cinema-studio-higgsfield
 https://higgsfield.ai/creator-hub/case-studies/vertexcgi-moria-campaign-higgsfield
 https://higgsfield.ai/creator-hub/case-studies/purga-cannes-lions-case-study
 https://higgsfield.ai/creator-hub/case-studies/brilliance-higgsfield-marketing-studio
@@ -1232,8 +1241,6 @@ https://higgsfield.ai/creator-hub/case-studies/how-bitt-animation-runs-hybrid-ai
 https://higgsfield.ai/creator-hub/case-studies/madonna-and-dolce-gabbana-with-sasha-kasiuha
 https://higgsfield.ai/creator-hub/case-studies/sinecera-hybrid-production-higgsfield
 https://higgsfield.ai/creator-hub/case-studies/adqua-case-study
-https://higgsfield.ai/creator-hub/case-studies/kerri-zane-emmy-producer-ai-film-test-higgsfield
-https://higgsfield.ai/creator-hub/case-studies/spanish-sandal-company-higgsfield
 https://higgsfield.ai/creator-hub/case-studies/14-million-organic-views-for-chicken-cottage-by-ali-san
 https://higgsfield.ai/creator-hub/case-studies/dream-slate-pictures-brings-40-years-of-indian-filmmaking-to-global-brands-with-higgsfield
 https://higgsfield.ai/creator-hub/case-studies/authors-first-turned-genghis-storyboards-into-video-takes-in-minutes-with-higgsfield

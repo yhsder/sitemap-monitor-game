@@ -21383,6 +21383,7 @@ https://wavespeed.ai/models/bytedance/seedance-v1-pro-i2v-720p
 https://wavespeed.ai/models/skywork-ai/skyreels-v4/reference-to-video
 https://wavespeed.ai/models/skywork-ai/skyreels-v4/image-to-video
 https://wavespeed.ai/models/skywork-ai/skyreels-v4/text-to-video
+https://wavespeed.ai/models/meshy/v7.5/text-to-3d
 https://wavespeed.ai/models/meshy/t2.5/text-to-3d
 https://wavespeed.ai/models/meshy/t2/text-to-3d
 https://wavespeed.ai/models/mirelo-ai/sfx-2.0/video-to-video
@@ -21455,6 +21456,8 @@ https://wavespeed.ai/models/google/veo3/image-to-video
 https://wavespeed.ai/models/vidu/image-to-video-q2-pro
 https://wavespeed.ai/models/vidu/image-to-video-q2-turbo
 https://wavespeed.ai/models/bytedance/omni-human-2.0
+https://wavespeed.ai/models/meshy/v7.5/multi-image-to-3d
+https://wavespeed.ai/models/meshy/v7.5/image-to-3d
 https://wavespeed.ai/models/wavespeed-ai/hunyuan-3d-v3.6/text-to-3d
 https://wavespeed.ai/models/wavespeed-ai/hunyuan-3d-v3.6/image-to-3d
 https://wavespeed.ai/models/bria/fibo-2.0/upscale
@@ -22086,7 +22089,6 @@ https://wavespeed.ai/llm/google/gemini-4-hydrogen
 https://wavespeed.ai/llm/anthropic/claude-sonnet-5
 https://wavespeed.ai/llm/tencent/hy3
 https://wavespeed.ai/llm/x-ai/grok-4.7
-https://wavespeed.ai/llm/tencent/hy4-preview
 https://wavespeed.ai/llm/upstage/solar-pro4
 https://wavespeed.ai/llm/openai/gpt-oss-120b
 https://wavespeed.ai/llm/qwen/qwen3.7-flash
