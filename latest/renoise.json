@@ -14,6 +14,7 @@ https://renoise.ai/ar/models/happywan
 https://renoise.ai/ar/models/kling
 https://renoise.ai/ar/models/kling-4
 https://renoise.ai/ar/models/kling-4-5
+https://renoise.ai/ar/models/kling-image-4
 https://renoise.ai/ar/models/magi-2
 https://renoise.ai/ar/models/midjourney
 https://renoise.ai/ar/models/minimax-h3
@@ -25,6 +26,7 @@ https://renoise.ai/ar/models/pixverse-v7
 https://renoise.ai/ar/models/qwen-image-3
 https://renoise.ai/ar/models/seedance-2
 https://renoise.ai/ar/models/seedance-2-5
+https://renoise.ai/ar/models/seedance-2-6
 https://renoise.ai/ar/models/seedance-4k
 https://renoise.ai/ar/models/seedream-5-5
 https://renoise.ai/ar/models/wan-3
@@ -92,6 +94,7 @@ https://renoise.ai/de/models/happywan
 https://renoise.ai/de/models/kling
 https://renoise.ai/de/models/kling-4
 https://renoise.ai/de/models/kling-4-5
+https://renoise.ai/de/models/kling-image-4
 https://renoise.ai/de/models/magi-2
 https://renoise.ai/de/models/midjourney
 https://renoise.ai/de/models/minimax-h3
@@ -103,6 +106,7 @@ https://renoise.ai/de/models/pixverse-v7
 https://renoise.ai/de/models/qwen-image-3
 https://renoise.ai/de/models/seedance-2
 https://renoise.ai/de/models/seedance-2-5
+https://renoise.ai/de/models/seedance-2-6
 https://renoise.ai/de/models/seedance-4k
 https://renoise.ai/de/models/seedream-5-5
 https://renoise.ai/de/models/vidu-q4
@@ -136,6 +140,8 @@ https://renoise.ai/blog/ai-character-consistency-guide
 https://renoise.ai/blog/ai-christmas-photo-prompts
 https://renoise.ai/blog/ai-marketing-for-small-businesses
 https://renoise.ai/blog/ai-video-cost-explained
+https://renoise.ai/blog/best-ai-for-image-generation
+https://renoise.ai/blog/best-ai-video-agents
 https://renoise.ai/blog/best-ai-video-generators
 https://renoise.ai/blog/best-higgsfield-alternatives
 https://renoise.ai/blog/black-falcon-ai
@@ -144,6 +150,7 @@ https://renoise.ai/blog/build-a-website-with-claude
 https://renoise.ai/blog/character-reference-sheet
 https://renoise.ai/blog/chatgpt-images-2-5-explained
 https://renoise.ai/blog/cheaper-than-higgsfield
+https://renoise.ai/blog/cheapest-ai-video-generator
 https://renoise.ai/blog/christmas-wallpaper-ideas
 https://renoise.ai/blog/claude-fable-5-2-video-image-prompts
 https://renoise.ai/blog/gta-6-prompts
@@ -330,6 +337,7 @@ https://renoise.ai/models/happywan
 https://renoise.ai/models/kling
 https://renoise.ai/models/kling-4
 https://renoise.ai/models/kling-4-5
+https://renoise.ai/models/kling-image-4
 https://renoise.ai/models/lyria
 https://renoise.ai/models/magi-2
 https://renoise.ai/models/midjourney
@@ -378,6 +386,10 @@ https://renoise.ai/es/alternatives/veo
 https://renoise.ai/es/alternatives/wan
 https://renoise.ai/es/blog/ai-character-consistency-guide
 https://renoise.ai/es/blog/ai-video-cost-explained
+https://renoise.ai/es/blog/best-ai-for-image-generation
+https://renoise.ai/es/blog/best-ai-video-agents
+https://renoise.ai/es/blog/best-ai-video-generators
+https://renoise.ai/es/blog/cheapest-ai-video-generator
 https://renoise.ai/es/blog/happywan-benchmark
 https://renoise.ai/es/blog/happywan-overview
 https://renoise.ai/es/blog/happywan-review
@@ -503,6 +515,7 @@ https://renoise.ai/es/models/happywan
 https://renoise.ai/es/models/kling
 https://renoise.ai/es/models/kling-4
 https://renoise.ai/es/models/kling-4-5
+https://renoise.ai/es/models/kling-image-4
 https://renoise.ai/es/models/lyria
 https://renoise.ai/es/models/magi-2
 https://renoise.ai/es/models/midjourney
@@ -516,6 +529,7 @@ https://renoise.ai/es/models/pixverse-v7
 https://renoise.ai/es/models/qwen-image-3
 https://renoise.ai/es/models/seedance-2
 https://renoise.ai/es/models/seedance-2-5
+https://renoise.ai/es/models/seedance-2-6
 https://renoise.ai/es/models/seedance-2-mini
 https://renoise.ai/es/models/seedance-4k
 https://renoise.ai/es/models/seedream
@@ -581,6 +595,7 @@ https://renoise.ai/fr/models/happywan
 https://renoise.ai/fr/models/kling
 https://renoise.ai/fr/models/kling-4
 https://renoise.ai/fr/models/kling-4-5
+https://renoise.ai/fr/models/kling-image-4
 https://renoise.ai/fr/models/magi-2
 https://renoise.ai/fr/models/midjourney
 https://renoise.ai/fr/models/minimax-h3
@@ -592,6 +607,7 @@ https://renoise.ai/fr/models/pixverse-v7
 https://renoise.ai/fr/models/qwen-image-3
 https://renoise.ai/fr/models/seedance-2
 https://renoise.ai/fr/models/seedance-2-5
+https://renoise.ai/fr/models/seedance-2-6
 https://renoise.ai/fr/models/seedance-4k
 https://renoise.ai/fr/models/seedream-5-5
 https://renoise.ai/fr/models/vidu-q4
@@ -643,6 +659,7 @@ https://renoise.ai/it/models/happywan
 https://renoise.ai/it/models/kling
 https://renoise.ai/it/models/kling-4
 https://renoise.ai/it/models/kling-4-5
+https://renoise.ai/it/models/kling-image-4
 https://renoise.ai/it/models/magi-2
 https://renoise.ai/it/models/midjourney
 https://renoise.ai/it/models/minimax-h3
@@ -654,6 +671,7 @@ https://renoise.ai/it/models/pixverse-v7
 https://renoise.ai/it/models/qwen-image-3
 https://renoise.ai/it/models/seedance-2
 https://renoise.ai/it/models/seedance-2-5
+https://renoise.ai/it/models/seedance-2-6
 https://renoise.ai/it/models/seedance-4k
 https://renoise.ai/it/models/seedream-5-5
 https://renoise.ai/it/models/wan-3
@@ -681,6 +699,10 @@ https://renoise.ai/ja/alternatives/wan
 https://renoise.ai/ja/blog/ai-character-consistency-guide
 https://renoise.ai/ja/blog/ai-game-style-video-prompts
 https://renoise.ai/ja/blog/ai-video-cost-explained
+https://renoise.ai/ja/blog/best-ai-for-image-generation
+https://renoise.ai/ja/blog/best-ai-video-agents
+https://renoise.ai/ja/blog/best-ai-video-generators
+https://renoise.ai/ja/blog/cheapest-ai-video-generator
 https://renoise.ai/ja/blog/happywan-benchmark
 https://renoise.ai/ja/blog/happywan-overview
 https://renoise.ai/ja/blog/happywan-review
@@ -816,6 +838,7 @@ https://renoise.ai/ja/models/happywan
 https://renoise.ai/ja/models/kling
 https://renoise.ai/ja/models/kling-4
 https://renoise.ai/ja/models/kling-4-5
+https://renoise.ai/ja/models/kling-image-4
 https://renoise.ai/ja/models/lyria
 https://renoise.ai/ja/models/magi-2
 https://renoise.ai/ja/models/midjourney
@@ -830,6 +853,7 @@ https://renoise.ai/ja/models/qwen-image-3
 https://renoise.ai/ja/models/seedance-2
 https://renoise.ai/ja/models/seedance-2-5
 https://renoise.ai/ja/models/seedance-2-5-flash
+https://renoise.ai/ja/models/seedance-2-6
 https://renoise.ai/ja/models/seedance-2-mini
 https://renoise.ai/ja/models/seedance-4k
 https://renoise.ai/ja/models/seedream
@@ -847,6 +871,10 @@ https://renoise.ai/ko/alternatives/kling
 https://renoise.ai/ko/alternatives/pixverse
 https://renoise.ai/ko/alternatives/pollo-ai
 https://renoise.ai/ko/alternatives/runway
+https://renoise.ai/ko/blog/best-ai-for-image-generation
+https://renoise.ai/ko/blog/best-ai-video-agents
+https://renoise.ai/ko/blog/best-ai-video-generators
+https://renoise.ai/ko/blog/cheapest-ai-video-generator
 https://renoise.ai/ko/blog/happywan-benchmark
 https://renoise.ai/ko/blog/happywan-overview
 https://renoise.ai/ko/blog/happywan-review
@@ -908,6 +936,7 @@ https://renoise.ai/ko/models/happywan
 https://renoise.ai/ko/models/kling
 https://renoise.ai/ko/models/kling-4
 https://renoise.ai/ko/models/kling-4-5
+https://renoise.ai/ko/models/kling-image-4
 https://renoise.ai/ko/models/magi-2
 https://renoise.ai/ko/models/midjourney
 https://renoise.ai/ko/models/minimax-h3
@@ -919,6 +948,7 @@ https://renoise.ai/ko/models/pixverse-v7
 https://renoise.ai/ko/models/qwen-image-3
 https://renoise.ai/ko/models/seedance-2
 https://renoise.ai/ko/models/seedance-2-5
+https://renoise.ai/ko/models/seedance-2-6
 https://renoise.ai/ko/models/seedance-4k
 https://renoise.ai/ko/models/seedream-5-5
 https://renoise.ai/ko/models/vidu-q4
@@ -945,6 +975,10 @@ https://renoise.ai/pt-BR/alternatives/veo
 https://renoise.ai/pt-BR/alternatives/wan
 https://renoise.ai/pt-BR/blog/ai-character-consistency-guide
 https://renoise.ai/pt-BR/blog/ai-video-cost-explained
+https://renoise.ai/pt-BR/blog/best-ai-for-image-generation
+https://renoise.ai/pt-BR/blog/best-ai-video-agents
+https://renoise.ai/pt-BR/blog/best-ai-video-generators
+https://renoise.ai/pt-BR/blog/cheapest-ai-video-generator
 https://renoise.ai/pt-BR/blog/happywan-benchmark
 https://renoise.ai/pt-BR/blog/happywan-overview
 https://renoise.ai/pt-BR/blog/happywan-review
@@ -1073,6 +1107,7 @@ https://renoise.ai/pt-BR/models/happywan
 https://renoise.ai/pt-BR/models/kling
 https://renoise.ai/pt-BR/models/kling-4
 https://renoise.ai/pt-BR/models/kling-4-5
+https://renoise.ai/pt-BR/models/kling-image-4
 https://renoise.ai/pt-BR/models/lyria
 https://renoise.ai/pt-BR/models/magi-2
 https://renoise.ai/pt-BR/models/midjourney
@@ -1086,6 +1121,7 @@ https://renoise.ai/pt-BR/models/pixverse-v7
 https://renoise.ai/pt-BR/models/qwen-image-3
 https://renoise.ai/pt-BR/models/seedance-2
 https://renoise.ai/pt-BR/models/seedance-2-5
+https://renoise.ai/pt-BR/models/seedance-2-6
 https://renoise.ai/pt-BR/models/seedance-2-mini
 https://renoise.ai/pt-BR/models/seedance-4k
 https://renoise.ai/pt-BR/models/seedream
@@ -1105,6 +1141,7 @@ https://renoise.ai/ru/models/happywan
 https://renoise.ai/ru/models/kling
 https://renoise.ai/ru/models/kling-4
 https://renoise.ai/ru/models/kling-4-5
+https://renoise.ai/ru/models/kling-image-4
 https://renoise.ai/ru/models/magi-2
 https://renoise.ai/ru/models/midjourney
 https://renoise.ai/ru/models/minimax-h3
@@ -1116,6 +1153,7 @@ https://renoise.ai/ru/models/pixverse-v7
 https://renoise.ai/ru/models/qwen-image-3
 https://renoise.ai/ru/models/seedance-2
 https://renoise.ai/ru/models/seedance-2-5
+https://renoise.ai/ru/models/seedance-2-6
 https://renoise.ai/ru/models/seedance-4k
 https://renoise.ai/ru/models/seedream-5-5
 https://renoise.ai/ru/models/wan-3
@@ -1168,6 +1206,7 @@ https://renoise.ai/tr/models/happywan
 https://renoise.ai/tr/models/kling
 https://renoise.ai/tr/models/kling-4
 https://renoise.ai/tr/models/kling-4-5
+https://renoise.ai/tr/models/kling-image-4
 https://renoise.ai/tr/models/magi-2
 https://renoise.ai/tr/models/midjourney
 https://renoise.ai/tr/models/minimax-h3
@@ -1179,6 +1218,7 @@ https://renoise.ai/tr/models/pixverse-v7
 https://renoise.ai/tr/models/qwen-image-3
 https://renoise.ai/tr/models/seedance-2
 https://renoise.ai/tr/models/seedance-2-5
+https://renoise.ai/tr/models/seedance-2-6
 https://renoise.ai/tr/models/seedance-4k
 https://renoise.ai/tr/models/seedream-5-5
 https://renoise.ai/tr/models/wan-3
@@ -1202,6 +1242,10 @@ https://renoise.ai/zh-CN/alternatives/veo
 https://renoise.ai/zh-CN/alternatives/wan
 https://renoise.ai/zh-CN/blog/ai-character-consistency-guide
 https://renoise.ai/zh-CN/blog/ai-video-cost-explained
+https://renoise.ai/zh-CN/blog/best-ai-for-image-generation
+https://renoise.ai/zh-CN/blog/best-ai-video-agents
+https://renoise.ai/zh-CN/blog/best-ai-video-generators
+https://renoise.ai/zh-CN/blog/cheapest-ai-video-generator
 https://renoise.ai/zh-CN/blog/happywan-benchmark
 https://renoise.ai/zh-CN/blog/happywan-overview
 https://renoise.ai/zh-CN/blog/happywan-review
@@ -1320,6 +1364,7 @@ https://renoise.ai/zh-CN/models/happywan
 https://renoise.ai/zh-CN/models/kling
 https://renoise.ai/zh-CN/models/kling-4
 https://renoise.ai/zh-CN/models/kling-4-5
+https://renoise.ai/zh-CN/models/kling-image-4
 https://renoise.ai/zh-CN/models/lyria
 https://renoise.ai/zh-CN/models/magi-2
 https://renoise.ai/zh-CN/models/midjourney
