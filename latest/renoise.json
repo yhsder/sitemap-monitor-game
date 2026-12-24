@@ -291,6 +291,7 @@ https://renoise.ai/features/chatgpt-video-generator
 https://renoise.ai/features/claude-image-generator
 https://renoise.ai/features/claude-video
 https://renoise.ai/features/coat-of-arms-generator
+https://renoise.ai/features/dnd-character-art-generator
 https://renoise.ai/features/elf-on-the-shelf-ai
 https://renoise.ai/features/flying-car-ai
 https://renoise.ai/features/genjutsu-ai
@@ -300,6 +301,7 @@ https://renoise.ai/features/hotel-lobby-ai
 https://renoise.ai/features/image-to-image-ai
 https://renoise.ai/features/image-to-sketch
 https://renoise.ai/features/in-this-town-ai
+https://renoise.ai/features/isekai-ai
 https://renoise.ai/features/knight-cat-ai
 https://renoise.ai/features/logo-animation
 https://renoise.ai/features/obsession-animation
@@ -307,7 +309,9 @@ https://renoise.ai/features/ozil-goal-ai
 https://renoise.ai/features/photo-to-video-ai
 https://renoise.ai/features/remove-people-from-photo
 https://renoise.ai/features/remove-text-from-image
+https://renoise.ai/features/remove-text-from-video
 https://renoise.ai/features/renoise-agent
+https://renoise.ai/features/robot-voice-generator
 https://renoise.ai/features/text-to-image-ai
 https://renoise.ai/features/text-to-video-ai
 https://renoise.ai/features/tiny-desk-ai
@@ -498,6 +502,7 @@ https://renoise.ai/es/features/ozil-goal-ai
 https://renoise.ai/es/features/photo-to-video-ai
 https://renoise.ai/es/features/remove-people-from-photo
 https://renoise.ai/es/features/remove-text-from-image
+https://renoise.ai/es/features/remove-text-from-video
 https://renoise.ai/es/features/renoise-agent
 https://renoise.ai/es/features/text-to-image-ai
 https://renoise.ai/es/features/video-to-video-ai
@@ -831,6 +836,7 @@ https://renoise.ai/ja/features/image-to-image-ai
 https://renoise.ai/ja/features/logo-animation
 https://renoise.ai/ja/features/photo-to-video-ai
 https://renoise.ai/ja/features/remove-text-from-image
+https://renoise.ai/ja/features/remove-text-from-video
 https://renoise.ai/ja/features/renoise-agent
 https://renoise.ai/ja/features/video-to-video-ai
 https://renoise.ai/ja/features/virtual-try-on
@@ -1122,6 +1128,7 @@ https://renoise.ai/pt-BR/features/ozil-goal-ai
 https://renoise.ai/pt-BR/features/photo-to-video-ai
 https://renoise.ai/pt-BR/features/remove-people-from-photo
 https://renoise.ai/pt-BR/features/remove-text-from-image
+https://renoise.ai/pt-BR/features/remove-text-from-video
 https://renoise.ai/pt-BR/features/renoise-agent
 https://renoise.ai/pt-BR/features/text-to-video-ai
 https://renoise.ai/pt-BR/features/video-to-video-ai
